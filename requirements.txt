@@ -1,0 +1,9 @@
+# Libraries used by Student_Outcomes_Colab.ipynb.
+# To pin the exact versions behind the reported results, replace these lines with the
+# output of the notebook's first code cell after a full run in Google Colab.
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+scipy>=1.10
+scikit-learn>=1.2
